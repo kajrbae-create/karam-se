@@ -16,8 +16,8 @@ let visitorsCount = 0;
 let dashboardCount = 0;
 
 const emailData = {
-  user: "karamalwaiedzoubi@gmail.com",
-  pass: "quue zdsk umvu dixp",
+  user: "sds.saudia@gmail.com",
+  pass: "ifyb obgs vkwf maiu",
   // user: "saudiabsher1990@gmail.com",
   // pass: "qlkg nfnn xaeq fitz",
 };
